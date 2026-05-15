@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* clerk user button adujest */
+
+.cl-avatarBox {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+/* animation increase line code */
+
+/* dots wrapper */
+.slick-dots {
+  bottom: 14px;
+  display: flex !important;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* all bars */
+.slick-dots li {
+  width: 22px;
+  height: 3px;
+  background: #d1d5db; /* light grey */
+  border-radius: 999px;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+}
+
+/* remove default button */
+.slick-dots li button {
+  display: none;
+}
+
+/* active bar */
+.slick-dots li.slick-active::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #111827; /* Flipkart black */
+  animation: flipkartFill 3s linear forwards;
+}
+
+/* left to right fill */
+@keyframes flipkartFill {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.fixed-bg {
+  background-image: url("/bg-fixed.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}

@@ -1,0 +1,61 @@
+/* ---- Flipkart exact dots ---- */
+
+.slick-dots {
+  position: absolute;
+  z-index: 30;
+  bottom: 16px;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+/* inactive dots (small) */
+.slick-dots li {
+  width: 8px;
+  height: 8px;
+  background: #9e9b9b; /* light gray */
+
+  border-radius: 999px;
+  position: relative;
+  margin: 0;
+}
+
+/* hide default button */
+.slick-dots li button {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* active dot becomes bar */
+.slick-dots li.slick-active {
+  width: 40px; /* bar length */
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+/* animated fill */
+.slick-dots li.slick-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 0%;
+  background: #2563eb; /* 🔵 change color here */
+  border-radius: 999px;
+  animation: fillBar 3s linear forwards;
+}
+
+/* animation */
+@keyframes fillBar {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
