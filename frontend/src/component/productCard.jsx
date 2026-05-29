@@ -8,7 +8,8 @@ const ProductCard = ({ product }) => {
 
   if (!product) return null;
 
-  const displayPrice = Math.round(product.price * 10);
+  // const displayPrice = Math.round(product.price * 10);
+  const displayPrice = product.price;
 
   return (
     <div className="border border-gray-200 rounded-2xl bg-white p-3 hover:shadow-xl transition">
@@ -47,7 +48,11 @@ const ProductCard = ({ product }) => {
         type="button"
         onClick={(e) => {
           e.stopPropagation(); // 🔥 MOST IMPORTANT LINE
-          addToCart(product);
+          // addToCart(product);
+          addToCart({
+            ...product,
+            price: displayPrice,
+          });
         }}
         className="mt-3 w-full flex items-center justify-center gap-2
                    bg-red-500 hover:bg-red-600

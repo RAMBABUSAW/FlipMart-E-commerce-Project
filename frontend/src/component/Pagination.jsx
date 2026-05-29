@@ -109,7 +109,7 @@ const Pagination = ({ totalPages, currentPage, setCurrentPage }) => {
       ref={containerRef}
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="flex justify-center items-center gap-2 mt-10 select-none"
+      className="flex justify-center items-center gap-4 mt-10 mb-10 select-none"
     >
       {/* PREV */}
       <button

@@ -43,12 +43,12 @@ const Products = () => {
   const totalPages = Math.ceil(filteredData.length / PRODUCTS_PER_PAGE);
 
   return (
-    <div className="pt-24">
+    <div className="pt-12 md:pt-24">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="flex gap-6">
+        <div className="flex flex-col lg:flex-row gap-6">
           <FilterSection />
 
-          <div className="flex-1">
+          <div className="flex-1 w-full">
             {filteredData.length === 0 ? (
               <div className="flex flex-col items-center justify-center h-[400px]">
                 <Lottie
@@ -62,7 +62,7 @@ const Products = () => {
               </div>
             ) : (
               <>
-                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5 gap-4">
                   {currentProducts.map((product) => (
                     <ProductCard key={product.id} product={product} />
                   ))}
